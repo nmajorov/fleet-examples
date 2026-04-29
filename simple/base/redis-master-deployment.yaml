@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: master
-          image: registry.k8s.io/redis:e2e
+          image: docker.io/nmajorov/redis-master:2.8.9
           resources:
             requests:
               cpu: 100m
